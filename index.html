@@ -5,6 +5,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulário de Cadastro</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        input[type="text"], 
+input[type="email"], 
+input[type="number"], 
+select, 
+textarea {
+    width: 100%; /* Faz o campo ocupar toda a largura disponível */
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Garante que o padding não "estoure" a largura */
+}
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -27,44 +77,49 @@
         <input type="number" id="idade" name="idade" required>
         <br><br>
 
+        <section>
+            <h2>Para qual matéria você deseja se inscrever?</h2>
 
-    </form>
+            <label for="inscricao_matematica">Matemática</label>
+            <input type="checkbox" id="inscricao_matematica" name="inscricao_matematica" value="matematica">
+            <br><br>
+            <label for="inscricao_portugues">Português</label>
+            <input type="checkbox" id="inscricao_portugues" name="inscricao_portugues" value="portugues">
+            <br><br>
+            <label for="inscricao_ciencias">Ciências</label>
+            <input type="checkbox" id="inscricao_ciencias" name="inscricao_ciencias" value="ciencias">
+            <br><br>
+            <label for="inscricao_historia">História</label>
+            <input type="checkbox" id="inscricao_historia" name="inscricao_historia" value="historia">
+            <br><br>
+            <label for="inscricao_geografia">Geografia</label>
+            <input type="checkbox" id="inscricao_geografia" name="inscricao_geografia" value="geografia">
 
-
-    <section>
-        <h2>Para qual matéria você deseja se inscrever?</h2>
-
-        <label value="matematica">Matemática</label>
-        <input type="checkbox" id="inscricao_matematica" name="inscricao_matematica">
-        <br><br>
-        <label value="portugues">Português</label>
-        <input type="checkbox" id="inscricao_portugues" name="inscricao_portugues">
-        <br><br>
-        <label value="ciencias">Ciências</label>
-        <input type="checkbox" id="inscricao_ciencias" name="inscricao_ciencias">
-        <br><br>
-        <label value="historia">História</label>
-        <input type="checkbox" id="inscricao_historia" name="inscricao_historia">
-        <br><br>
-        <label value="geografia">Geografia</label>
-        <input type="checkbox" id="inscricao_geografia" name="inscricao_geografia">
-        </select>
-    </section>
+        </section>
         <br>
         <aside>
             <h3>Turnos Disponíveis</h3>
-            <ul>
-                <li>Matutino</li>
-                <li>Vespertino</li>
-                <li>Noturno</li>
-            </ul>
-        </aside>
-<br>
-    
+            <!-- Exemplo de Radio Buttons para o Turno -->
+            <fieldset>
+                <legend>Escolha o Turno:</legend>
+                <input type="radio" id="matutino" name="turno" value="matutino">
+                <label for="matutino">Matutino</label><br>
 
-    
+                <input type="radio" id="vespertino" name="turno" value="vespertino">
+                <label for="vespertino">Vespertino</label><br>
+
+                <input type="radio" id="noturno" name="turno" value="noturno">
+                <label for="noturno">Noturno</label>
+            </fieldset>
+
+        </aside>
+        <br>
+
+
+
+
         <label for="nivel de escolaridade">Nível de Escolaridade: </label>
-        <select id="nivel_escolaridade" name="nivel_escolaridade">
+        <select id="nivel de escolaridade" name="nivel de escolaridade">
             <option value="ensino superior completo">Ensino Superio Completo</option>
             <option value="cursando mestrado">Cursando Mestrado</option>
             <option value="metrado completo">Mestrado Completo</option>
@@ -84,8 +139,12 @@
         <br><br>
 
         <input type="submit" value="Enviar">
-        </form>
-    </article>
+
+        
+
+      
+    </form>
+
 
 
 </body>
